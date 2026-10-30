@@ -1,8 +1,8 @@
 export const basicBlueprint = (customLogic, logicKey, configKey) => {
   customLogic[logicKey] = {
     SSOT: [],
-    types: [], // must be alligned with SSOT
-    placeholders: [], // must be alligned with SSOT
+    types: [], // must be aligned with SSOT
+    placeholders: [], // must be aligned with SSOT
     onChangeFuncs: {},
     onChangeIndexes: [], // track the position in SSOT
     onBlurFuncs: {},

@@ -8,11 +8,9 @@ const optionMsg = (coord) => {
   return `Values in the ids array must be unique. Change the value at position ${coord.array}`;
 };
 
-(". Check the ids array in options and change the value in ");
-
-export const uniqueIdGuard = (coords, configArray, customLogic, SSOTS) => {
+export const uniqueIdGuard = (coords, configArray, customLogic) => {
   for (let i = 0; i < coords.length; i++) {
-    const { category, nidificate, position, id } = coords[i];
+    const { category, nidificate, position } = coords[i];
     const logicKey = category + "Logic";
     const logicObj = customLogic[logicKey];
     const element = configArray[position];

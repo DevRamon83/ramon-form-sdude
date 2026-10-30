@@ -14,8 +14,8 @@ export const invalidLength = (caller, id, only) => {
   return `The ${caller} object in ${id} must contain only the ${only}`;
 };
 
-export const missingKey = (key, postion) => {
-  return `The ${key} key in ${postion} is missing`;
+export const missingKey = (key, position) => {
+  return `The ${key} key in ${position} is missing`;
 };
 
 export const notAnArray = (caller, id) => {

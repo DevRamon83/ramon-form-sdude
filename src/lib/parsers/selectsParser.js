@@ -1,6 +1,6 @@
 import { selectsError } from "../errors/errorHandlers";
 import { notAlign } from "../errors/errorMessages";
-import { disalignmentCheck } from "../guards/atomicGuards";
+import { misalignmentCheck } from "../guards/atomicGuards";
 import { selectsGuard } from "../guards/selectsGuard";
 import { selectsBlueprint } from "../blueprints/blueprints";
 
@@ -17,7 +17,7 @@ export const selectsParser = (element, logicObj) => {
   const labelsError = "Labels must be an array";
   invalidLabels && selectsError(labelsError, logicObj, id, "labels");
 
-  const aligned = disalignmentCheck(options, labels);
+  const aligned = misalignmentCheck(options, labels);
 
   if (!aligned) {
     const msg = notAlign("options", "labels", id);

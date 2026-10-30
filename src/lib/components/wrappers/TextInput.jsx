@@ -9,7 +9,7 @@ with 3000+ controlled inputs, the overhead of React's high-level reconciliation
 is slower than our targeted reference-based memoization.
 */
 
-function TextInput({ dataField, isAsync, i18n }) {
+function TextInput({ dataField, isAsync }) {
   return useMemo(() => {
     const component = <InputField dataField={dataField} />;
 
@@ -18,7 +18,7 @@ function TextInput({ dataField, isAsync, i18n }) {
     ) : (
       <RenderGate component={component} dataField={dataField} />
     );
-  }, [dataField?.state?.value, i18n]);
+  }, [dataField?.state?.value]);
 }
 
 export default TextInput;

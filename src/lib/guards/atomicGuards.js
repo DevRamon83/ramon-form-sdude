@@ -1,4 +1,4 @@
-import { basicError, funcsError } from "../errors/errorHandlers";
+import { basicError, funcsError, selectsError } from "../errors/errorHandlers";
 import { notAString } from "../errors/errorMessages";
 import { handlersDispatcher } from "../parsers/helpers/handlersDispatcher";
 
@@ -21,7 +21,7 @@ export const funcCheck = (datum, element, caller) => {
   return isValidType;
 };
 
-export const disalignmentCheck = (firsArray, secondArray) => {
+export const misalignmentCheck = (firsArray, secondArray) => {
   if (!firsArray || !secondArray) return false;
   return firsArray.length === secondArray.length;
 };

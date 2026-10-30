@@ -40,7 +40,6 @@ export default function Sync() {
         "signup.js"), it will be extremely easy to find everything you need for
         any future updates.
       </p>
-
       <h2 className="ramon__h2">Using the hook</h2>
       <p className="ramon__p">
         Once you've decided on your file system organization, simply create an
@@ -53,9 +52,8 @@ export default function Sync() {
       </p>
       <p className="ramon__p">
         <strong>Be precise with your configuration keys</strong>; the engine
-        expects exactly configArray, isAsync, and i18n. If you misspell
-        configArray, the system will catch the error and show you a generic
-        alert.{" "}
+        expects exactly configArray and isAsync. If you misspell configArray,
+        the system will catch the error and show you a generic alert.{" "}
         <u>
           However, since the other two keys are optional, I can't help you if
           you get them wrong
@@ -195,6 +193,17 @@ export default function Sync() {
         to the form (formRef.current.reset()) or just go with a good old, brutal
         page refresh.
       </p>
+      <h2 className="ramon__h2">Input Classes and Styling</h2>
+      <p className="ramon__p">
+        You can easily customize the styles of your inputs using standard CSS
+        selectors. Since every input has a unique ID, you can target specific
+        elements directly, or select them as child elements of the parent form.
+        You have full flexibility to choose the approach that best fits your
+        needs. The only exception is the character/word counter box for
+        textareas. This is the only part of the JSX that you cannot target via
+        custom IDs. To styled this element, use its pre-defined built-in class:
+        <strong>"ramon__counterContainer"</strong>.
+      </p>
       <h2 className="ramon__h2">Accessing state and returns values</h2>
       <p className="ramon__p">
         As for accessing the values of controlled components, simply call them
@@ -225,10 +234,10 @@ export default function Sync() {
         .<br />
         <strong>
           The only exceptions are when you need to fetch configuration objects
-          asynchronously or handle i18n (language changes)
+          asynchronously
         </strong>
-        . For these scenarios, you'll find a dedicated, simple workflow
-        explained in the specific tabs of this documentation.The only case where
+        . For this scenario, you'll find a dedicated, simple workflow explained
+        in the specific tabs of this documentation.The only case where
         configArray can be managed dynamically is if you need to fetch
         configuration objects; in that case, you'll just need to follow a couple
         of extra small steps, nothing complicated. So, what’s next? If you want

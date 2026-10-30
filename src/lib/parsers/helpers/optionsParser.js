@@ -1,4 +1,4 @@
-import { disalignmentCheck } from "../../guards/atomicGuards";
+import { misalignmentCheck } from "../../guards/atomicGuards";
 import { notAlign } from "../../errors/errorMessages";
 import { optionsError } from "../../errors/errorHandlers";
 import {
@@ -28,7 +28,7 @@ export const optionsParser = (commons) => {
 
   invalidArrays(ids, labels, name, commons);
 
-  disalignmentCheck(ids, labels)
+  misalignmentCheck(ids, labels)
     ? optionsGuard(ids, labels, commons)
     : optionsError(notAlign("ids", "labels", name), commons, "options");
 };

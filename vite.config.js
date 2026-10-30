@@ -16,7 +16,6 @@ export default defineConfig({
       name: "RamonFormSDUDE",
       fileName: (format, entryName) =>
         `ramon-form-sdude-${entryName}.${format}.js`,
-      // CAMBIA QUESTA RIGA:
       formats: ["es"],
     },
     rollupOptions: {

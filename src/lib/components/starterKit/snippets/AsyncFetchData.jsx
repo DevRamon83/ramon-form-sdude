@@ -31,9 +31,8 @@ export default function AsyncFetchData() {
       <span className="PRIvar">fetchedConfigs</span>,{"\n"}
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span className="PRIsub">isAsync</span>
       :&nbsp;
-      <span className="PRIdeclare">true</span>,{"\n"}
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span className="PRIsub">i18n</span>:&nbsp;
-      <span className="PRIdeclare">false</span>,{"\n"}
+      <span className="PRIdeclare">true</span>
+      {"\n"}
       &nbsp;&nbsp;&nbsp;<span className="PRIparentheses">{"}"}</span>
       <span className="PRIdeclare">)</span>
       {"\n"}

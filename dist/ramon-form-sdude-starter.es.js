@@ -1,6 +1,6 @@
-import { j as e, v as g } from "./validTypes-BIzwwAsG.js";
-import { useState as j, useEffect as y } from "react";
-function b() {
+import { j as e, v as R } from "./validTypes-BIzwwAsG.js";
+import { useState as j, useEffect as P } from "react";
+function y() {
   return /* @__PURE__ */ e.jsxs("p", { className: "ramon__ide", children: [
     /* @__PURE__ */ e.jsx("span", { className: "PRIfunc", children: "useEffect" }),
     /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: "(" }),
@@ -51,14 +51,6 @@ function b() {
     /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "isAsync" }),
     ": ",
     /* @__PURE__ */ e.jsx("span", { className: "PRIdeclare", children: "true" }),
-    ",",
-    `
-`,
-    "     ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "i18n" }),
-    ": ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIdeclare", children: "false" }),
-    ",",
     `
 `,
     "   ",
@@ -76,7 +68,7 @@ function b() {
     /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: ")" })
   ] });
 }
-function v() {
+function b() {
   return /* @__PURE__ */ e.jsxs("p", { className: "ramon__ide", children: [
     /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "{" }),
     /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "fields" }),
@@ -201,7 +193,7 @@ function w() {
     /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: ")" })
   ] });
 }
-function k() {
+function v() {
   return /* @__PURE__ */ e.jsxs("p", { className: "ramon__ide", children: [
     /* @__PURE__ */ e.jsx("span", { className: "PRIdeclare", children: "const" }),
     " ",
@@ -227,21 +219,13 @@ function k() {
     /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "isAsync" }),
     ": ",
     /* @__PURE__ */ e.jsx("span", { className: "PRIdeclare", children: "true" }),
-    ",",
-    `
-`,
-    "  ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "i18n" }),
-    ": ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIdeclare", children: "false" }),
-    ",",
     `
 `,
     /* @__PURE__ */ e.jsx("span", { className: "PRIfunc", children: "}" }),
     /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: ")" })
   ] });
 }
-function _() {
+function k() {
   return /* @__PURE__ */ e.jsxs(e.Fragment, { children: [
     /* @__PURE__ */ e.jsxs("p", { className: "ramon__p", children: [
       "In most cases, forms are static and synchronous by nature, so we design them directly within our components without needing to manage any side effects. However, there are scenarios where you might need to fetch data from a database or a global state, for instance in a multi-language website.",
@@ -253,7 +237,7 @@ function _() {
       ". Setting up the asynchronous mode is very simple and takes just a few steps, which I will summarize below:"
     ] }),
     /* @__PURE__ */ e.jsx("p", { className: "ramon__p", children: "1. Create a React state and initialize it:" }),
-    /* @__PURE__ */ e.jsx(k, {}),
+    /* @__PURE__ */ e.jsx(v, {}),
     /* @__PURE__ */ e.jsx("p", { className: "ramon__p", children: "2. Pass the state to the hook:" }),
     /* @__PURE__ */ e.jsx(w, {}),
     /* @__PURE__ */ e.jsxs("p", { className: "ramon__p", children: [
@@ -264,14 +248,14 @@ function _() {
       /* @__PURE__ */ e.jsx("strong", { children: "I used an effect to handle the fetch logic, but you are not required to do so" }),
       ". You can use any logic you prefer; you can even write it directly within the component body. The reactivity is driven by the state itself."
     ] }),
-    /* @__PURE__ */ e.jsx(b, {}),
+    /* @__PURE__ */ e.jsx(y, {}),
     /* @__PURE__ */ e.jsxs("p", { className: "ramon__p", children: [
       "4.",
       " ",
       /* @__PURE__ */ e.jsx("strong", { children: /* @__PURE__ */ e.jsx("u", { children: "You must pass an isAsync prop with a value of true to every individual component you render" }) }),
       ". This notifies them that you are in asynchronous mode. Additionally, ensure you use conditional logic for the form rendering to prevent the app from crashing in the absence of data."
     ] }),
-    /* @__PURE__ */ e.jsx(v, {}),
+    /* @__PURE__ */ e.jsx(b, {}),
     /* @__PURE__ */ e.jsxs("p", { className: "ramon__p", children: [
       "As you can see, the setup is straightforward. You will have no issues as long as the state array remains immutable after being populated. In fact,",
       " ",
@@ -285,7 +269,7 @@ function _() {
     ] })
   ] });
 }
-function T() {
+function _() {
   return /* @__PURE__ */ e.jsxs(e.Fragment, { children: [
     /* @__PURE__ */ e.jsxs("p", { className: "ramon__p", children: [
       "For those who want to understand how this library works (and not just settle for the fact that it does) this section explains the choices made during development.",
@@ -380,305 +364,10 @@ function T() {
     ] })
   ] });
 }
-function R() {
-  return /* @__PURE__ */ e.jsxs(e.Fragment, { children: [
-    /* @__PURE__ */ e.jsx("span", { className: "PRIdeclare", children: "const" }),
-    " ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "data" }),
-    " = ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: " [" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "username, email, confirmEmail, password, confirmPassword" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: "]" }),
-    `
-`,
-    `
-`,
-    /* @__PURE__ */ e.jsx("span", { className: "PRIdeclare", children: "const" }),
-    " ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "objConfig" }),
-    " = ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: "{" }),
-    `
-`,
-    "  ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "configArray:" }),
-    " ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "data" }),
-    ",",
-    `
-`,
-    "  ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "isAsync:" }),
-    " ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIdeclare", children: "false" }),
-    ",",
-    `
-`,
-    "  ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "i18n:" }),
-    " ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "lang" }),
-    ",",
-    `
-`,
-    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: "}" })
-  ] });
+function T() {
+  return /* @__PURE__ */ e.jsx(e.Fragment, { children: /* @__PURE__ */ e.jsx("p", { className: "ramon__p", children: "If your application is multi-language, you likely already have a logic (a hook, a context, or a state) managing your translations. To make your forms reactive to language changes, you simply need to pass your language state to the key attribute of the form component. This ensures that whenever the language changes, React will unmount and remount the component, instantly applying the new translations." }) });
 }
 function C() {
-  return /* @__PURE__ */ e.jsxs(e.Fragment, { children: [
-    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: "// lang is your reactive state (e.g., from a Context or a simple useState)" }),
-    `
-`,
-    /* @__PURE__ */ e.jsx("span", { className: "PRIdeclare", children: "const" }),
-    " ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "placeholder" }),
-    " = ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: "{" }),
-    " ",
-    `
-`,
-    "  ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "eng: " }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIstrings", children: '"username"' }),
-    ",",
-    `
-`,
-    "  ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "spa: " }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIstrings", children: '"usuario"' }),
-    ",",
-    `
-`,
-    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: "}" }),
-    " ",
-    `
-`,
-    `
-`,
-    /* @__PURE__ */ e.jsx("span", { className: "PRIdeclare", children: "const" }),
-    " ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "username" }),
-    " = ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: "{" }),
-    " ",
-    `
-`,
-    "  ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "id: " }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIstrings", children: '"username"' }),
-    ",",
-    `
-`,
-    "  ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "type: " }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIstrings", children: '"text"' }),
-    ",",
-    `
-`,
-    "  ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "placeholder: " }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "placeholder" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "[" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "lang" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "]" }),
-    ",",
-    `
-`,
-    "  ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "label: " }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "label" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "[" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "lang" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "]" }),
-    ",",
-    `
-`,
-    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: "}" })
-  ] });
-}
-function F() {
-  return /* @__PURE__ */ e.jsxs("p", { className: "ramon__ide", children: [
-    /* @__PURE__ */ e.jsx(C, {}),
-    `
-`,
-    `
-`,
-    /* @__PURE__ */ e.jsx(R, {}),
-    `
-`,
-    `
-`,
-    /* @__PURE__ */ e.jsx("span", { className: "PRIdeclare", children: "const" }),
-    " ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: "{" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "fields" }),
-    ", ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "groups" }),
-    ", ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "selects" }),
-    ", ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "textareas" }),
-    ", ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "resets" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: "}" }),
-    " = ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIfunc", children: "useRamonForms" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: "(" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "objConfig" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: ")" }),
-    `
-`,
-    `
-`,
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "<form" }),
-    " ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIattribute", children: "ref" }),
-    "=",
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "{" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "formRef" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "}" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: ">" }),
-    `
-`,
-    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: "{/* Passing i18n={lang} ensures the component re-renders when the language changes */}" }),
-    `
-`,
-    "  ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "<" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIcomponents", children: "TextInput" }),
-    " ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIattribute", children: "dataField" }),
-    "=",
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "{" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "fields" }),
-    ".",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "username" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "}" }),
-    " ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIattribute", children: "i18n" }),
-    "=",
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "{" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "lang" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "}" }),
-    " ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "/>" }),
-    `
-`,
-    "  ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "<" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIcomponents", children: "EmailInput" }),
-    " ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIattribute", children: "dataField" }),
-    "=",
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "{" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "fields" }),
-    ".",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "email" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "}" }),
-    " ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIattribute", children: "i18n" }),
-    "=",
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "{" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "lang" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "}" }),
-    " ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "/>" }),
-    `
-`,
-    "  ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "<" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIcomponents", children: "EmailInput" }),
-    " ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIattribute", children: "dataField" }),
-    "=",
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "{" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "fields" }),
-    ".",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "confirmEmail" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "}" }),
-    " ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIattribute", children: "i18n" }),
-    "=",
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "{" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "lang" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "}" }),
-    " ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "/>" }),
-    `
-`,
-    "  ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "<" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIcomponents", children: "PasswordInput" }),
-    " ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIattribute", children: "dataField" }),
-    "=",
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "{" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "fields" }),
-    ".",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "password" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "}" }),
-    " ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIattribute", children: "i18n" }),
-    "=",
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "{" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "lang" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "}" }),
-    " ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "/>" }),
-    `
-`,
-    "  ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "<" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIcomponents", children: "PasswordInput" }),
-    " ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIattribute", children: "dataField" }),
-    "=",
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "{" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "fields" }),
-    ".",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "confirmPassword" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "}" }),
-    " ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRIattribute", children: "i18n" }),
-    "=",
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "{" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "lang" }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "}" }),
-    " ",
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "/>" }),
-    `
-`,
-    /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "</form>" })
-  ] });
-}
-function S() {
-  return /* @__PURE__ */ e.jsxs(e.Fragment, { children: [
-    /* @__PURE__ */ e.jsx("p", { className: "ramon__p", children: "If your application is multi-language, you likely already have a logic (a hook, a context, or a state) managing your translations. To make your forms reactive to language changes, you simply need to follow three steps:" }),
-    /* @__PURE__ */ e.jsxs("p", { className: "ramon__p", children: [
-      "1. ",
-      /* @__PURE__ */ e.jsx("strong", { children: "Map the i18n key" }),
-      ": Pass your language state (the one that triggers the update across the rest of your site) to the i18n property inside objConfig. This tells the Ramon engine exactly when it’s time to recalculate the labels.",
-      /* @__PURE__ */ e.jsx("br", {}),
-      "2. ",
-      /* @__PURE__ */ e.jsx("strong", { children: "Propagate the i18n prop" }),
-      ': Pass that same variable as a prop to the components rendering your inputs. This "unlocks" the UI and forces an immediate visual update.',
-      /* @__PURE__ */ e.jsx("br", {}),
-      " 3. ",
-      /* @__PURE__ */ e.jsx("strong", { children: "Use dynamic variables" }),
-      ": Populate your labels (e.g., label or placeholder) using the variables that hold your translations, exactly as you would in any standard React component."
-    ] }),
-    /* @__PURE__ */ e.jsx(F, {}),
-    /* @__PURE__ */ e.jsxs("p", { className: "ramon__p", children: [
-      "Naturally, you can use any logic you prefer for these dynamic variables, including external libraries;",
-      " ",
-      /* @__PURE__ */ e.jsx("u", { children: "the key point is that as long as those variables are reactive, your input texts will change right along with them" }),
-      ". In other words when you develop a multi-language site, you might have a variable (e.g. title) that is itself reactive and changes whenever the global language state updates. Normally, you’d render that string in JSX like this: ",
-      "<h1>{title}</h1>",
-      ". In Ramon’s configuration objects, you do exactly the same thing. No new syntax to learn."
-    ] })
-  ] });
-}
-function A() {
   return /* @__PURE__ */ e.jsxs(e.Fragment, { children: [
     /* @__PURE__ */ e.jsx("br", {}),
     /* @__PURE__ */ e.jsx("br", {}),
@@ -699,7 +388,7 @@ function A() {
     /* @__PURE__ */ e.jsx("br", {})
   ] });
 }
-function I() {
+function f() {
   return /* @__PURE__ */ e.jsxs(e.Fragment, { children: [
     /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: "// Required: This ID becomes the key in the 'fields' object, must be a string" }),
     `
@@ -715,7 +404,7 @@ function I() {
 `
   ] });
 }
-function h({ requiredGroups: s }) {
+function m({ requiredGroups: s }) {
   const n = s || "// Optional: Set 'true' for required field (remove if not needed)";
   return /* @__PURE__ */ e.jsxs(e.Fragment, { children: [
     /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: n }),
@@ -739,8 +428,8 @@ function d() {
   return /* @__PURE__ */ e.jsxs("p", { className: "ramon__ide ramon__ideComments", children: [
     `
 `,
-    /* @__PURE__ */ e.jsx(I, {}),
-    /* @__PURE__ */ e.jsx(h, {})
+    /* @__PURE__ */ e.jsx(f, {}),
+    /* @__PURE__ */ e.jsx(m, {})
   ] });
 }
 function u({ type: s }) {
@@ -748,7 +437,7 @@ function u({ type: s }) {
   return /* @__PURE__ */ e.jsxs("p", { className: "ramon__ide ramon__ideComments", children: [
     `
 `,
-    /* @__PURE__ */ e.jsx(I, {}),
+    /* @__PURE__ */ e.jsx(f, {}),
     /* @__PURE__ */ e.jsxs("span", { className: "PRIparentheses", children: [
       "// Optional: must be a ",
       a
@@ -764,7 +453,7 @@ function u({ type: s }) {
     /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: "// Optional: must be a number" }),
     `
 `,
-    /* @__PURE__ */ e.jsx(h, {})
+    /* @__PURE__ */ e.jsx(m, {})
   ] });
 }
 function x({
@@ -860,15 +549,15 @@ function o() {
     ";"
   ] });
 }
-function E({
+function S({
   id: s,
   label: a,
   type: n,
   placeholder: t,
   constName: i,
-  min: m,
-  max: l,
-  step: c
+  min: h,
+  max: c,
+  step: l
 }) {
   return /* @__PURE__ */ e.jsxs(e.Fragment, { children: [
     /* @__PURE__ */ e.jsx(
@@ -883,19 +572,19 @@ function E({
     ),
     "  ",
     /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "min: " }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: m }),
+    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: h }),
     ",",
     `
 `,
     "  ",
     /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "max: " }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: l }),
+    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: c }),
     ",",
     `
 `,
     "  ",
     /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "step: " }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: c }),
+    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: l }),
     ",",
     `
 `,
@@ -923,15 +612,15 @@ function p({
     /* @__PURE__ */ e.jsx(o, {})
   ] });
 }
-function N({
+function I({
   id: s,
   label: a,
   type: n,
   placeholder: t,
   constName: i,
-  min: m,
-  max: l,
-  step: c
+  min: h,
+  max: c,
+  step: l
 }) {
   return /* @__PURE__ */ e.jsxs(e.Fragment, { children: [
     /* @__PURE__ */ e.jsx(
@@ -948,7 +637,7 @@ function N({
     /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "min: " }),
     /* @__PURE__ */ e.jsxs("span", { className: "PRIstrings", children: [
       '"',
-      m,
+      h,
       '"'
     ] }),
     ",",
@@ -958,7 +647,7 @@ function N({
     /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "max: " }),
     /* @__PURE__ */ e.jsxs("span", { className: "PRIstrings", children: [
       '"',
-      l,
+      c,
       '"'
     ] }),
     ",",
@@ -966,14 +655,14 @@ function N({
 `,
     "  ",
     /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "step: " }),
-    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: c }),
+    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: l }),
     ",",
     `
 `,
     /* @__PURE__ */ e.jsx(o, {})
   ] });
 }
-function f({ type: s }) {
+function N({ type: s }) {
   return /* @__PURE__ */ e.jsxs(e.Fragment, { children: [
     /* @__PURE__ */ e.jsx("span", { className: "PRIdeclare", children: "const" }),
     " ",
@@ -1035,7 +724,7 @@ function f({ type: s }) {
     /* @__PURE__ */ e.jsx(o, {})
   ] });
 }
-function P({ requiredGroups: s }) {
+function g({ requiredGroups: s }) {
   return /* @__PURE__ */ e.jsxs("p", { className: "ramon__ide ramon__ideComments", children: [
     `
 `,
@@ -1058,10 +747,10 @@ function P({ requiredGroups: s }) {
     /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: "// Required: This name becomes the key in the 'groups' object" }),
     `
 `,
-    /* @__PURE__ */ e.jsx(h, { requiredGroups: s })
+    /* @__PURE__ */ e.jsx(m, { requiredGroups: s })
   ] });
 }
-function D() {
+function F() {
   return /* @__PURE__ */ e.jsxs(e.Fragment, { children: [
     /* @__PURE__ */ e.jsx("span", { className: "PRIdeclare", children: "const" }),
     " ",
@@ -1107,7 +796,7 @@ function D() {
     /* @__PURE__ */ e.jsx(o, {})
   ] });
 }
-function H() {
+function A() {
   return /* @__PURE__ */ e.jsxs("p", { className: "ramon__ide ramon__ideComments", children: [
     `
 `,
@@ -1126,10 +815,10 @@ function H() {
     /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: "// Optional: UI label (remove if not needed)" }),
     `
 `,
-    /* @__PURE__ */ e.jsx(h, {})
+    /* @__PURE__ */ e.jsx(m, {})
   ] });
 }
-function q({
+function D({
   id: s,
   label: a,
   type: n,
@@ -1174,11 +863,11 @@ function q({
     /* @__PURE__ */ e.jsx(o, {})
   ] });
 }
-function M() {
+function E() {
   return /* @__PURE__ */ e.jsxs("p", { className: "ramon__ide ramon__ideComments", children: [
     `
 `,
-    /* @__PURE__ */ e.jsx(I, {}),
+    /* @__PURE__ */ e.jsx(f, {}),
     /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: "// Optional: Number of visible text lines" }),
     `
 `,
@@ -1191,10 +880,10 @@ function M() {
     /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: "// Optional: Set a char limit and counter (Mutually exclusive with maxWords)" }),
     `
 `,
-    /* @__PURE__ */ e.jsx(h, {})
+    /* @__PURE__ */ e.jsx(m, {})
   ] });
 }
-const O = {
+const q = {
   id: "username",
   type: "text",
   label: "Enter your username",
@@ -1202,7 +891,7 @@ const O = {
   constName: "username",
   component: p,
   comments: d
-}, U = {
+}, H = {
   id: "email",
   type: "email",
   label: "Enter your email",
@@ -1210,7 +899,7 @@ const O = {
   constName: "email",
   component: p,
   comments: d
-}, z = {
+}, M = {
   id: "phone",
   type: "tel",
   label: "Enter your phone number",
@@ -1218,7 +907,7 @@ const O = {
   constName: "phone",
   component: p,
   comments: d
-}, B = {
+}, O = {
   id: "website",
   type: "url",
   label: "Enter your website url",
@@ -1226,7 +915,7 @@ const O = {
   constName: "website",
   component: p,
   comments: d
-}, W = {
+}, U = {
   id: "password",
   type: "password",
   label: "Enter your password",
@@ -1234,7 +923,7 @@ const O = {
   constName: "password",
   component: p,
   comments: d
-}, L = {
+}, z = {
   id: "age",
   type: "number",
   label: "Enter your age",
@@ -1244,9 +933,9 @@ const O = {
   max: 67,
   step: 1,
   interfaceType: "number",
-  component: E,
+  component: S,
   comments: u
-}, K = {
+}, B = {
   id: "birthday",
   type: "date",
   label: "When is your birthday?",
@@ -1256,9 +945,9 @@ const O = {
   max: "1990-01-01",
   step: 60,
   interfaceType: "date",
-  component: N,
+  component: I,
   comments: u
-}, G = {
+}, W = {
   id: "time",
   type: "time",
   label: "What time is it?",
@@ -1268,9 +957,9 @@ const O = {
   max: "20:00",
   step: 60,
   interfaceType: "date",
-  component: N,
+  component: I,
   comments: u
-}, Y = {
+}, L = {
   id: "leave",
   type: "datetime-local",
   label: "When do you want to leave?",
@@ -1280,29 +969,29 @@ const O = {
   max: "2030-01-01T20:30",
   step: 60,
   interfaceType: "date",
-  component: N,
+  component: I,
   comments: u
-}, J = {
+}, Y = {
   type: "radio",
-  component: f,
-  comments: P
-}, X = {
+  component: N,
+  comments: g
+}, K = {
   type: "checkbox",
-  component: f,
-  comments: P,
+  component: N,
+  comments: g,
   requiredGroups: "// Optional: true (native) only for single checkbox. Multiple options need custom logic"
-}, V = {
-  component: D,
-  comments: H,
+}, G = {
+  component: F,
+  comments: A,
   requiredGroups: "// Optional: true to require one selection from the group (native)"
-}, $ = {
+}, J = {
   id: "message",
   type: "textarea",
   label: "Your message",
   placeholder: "Dear John, hello",
   constName: "message",
-  component: q,
-  comments: M
+  component: D,
+  comments: E
 };
 function r({ props: s }) {
   return /* @__PURE__ */ e.jsxs("div", { className: "ramon__panel", children: [
@@ -1328,10 +1017,10 @@ function r({ props: s }) {
     )
   ] });
 }
-function Q() {
+function X() {
   const [s, a] = j("text");
   return /* @__PURE__ */ e.jsxs("div", { className: "ramon__tabContainer", children: [
-    /* @__PURE__ */ e.jsx("div", { className: "ramon__tabMenu", children: g.map((n) => /* @__PURE__ */ e.jsx(
+    /* @__PURE__ */ e.jsx("div", { className: "ramon__tabMenu", children: R.map((n) => /* @__PURE__ */ e.jsx(
       "div",
       {
         className: `ramon__tabBtn ${s === n ? "ramon__active" : ""}`,
@@ -1341,23 +1030,23 @@ function Q() {
       n
     )) }),
     /* @__PURE__ */ e.jsxs("div", { className: "ramon__tabContent", children: [
-      s === "text" && /* @__PURE__ */ e.jsx(r, { props: O }),
-      s === "email" && /* @__PURE__ */ e.jsx(r, { props: U }),
-      s === "tel" && /* @__PURE__ */ e.jsx(r, { props: z }),
-      s === "url" && /* @__PURE__ */ e.jsx(r, { props: B }),
-      s === "password" && /* @__PURE__ */ e.jsx(r, { props: W }),
-      s === "number" && /* @__PURE__ */ e.jsx(r, { props: L }),
-      s === "date" && /* @__PURE__ */ e.jsx(r, { props: K }),
-      s === "time" && /* @__PURE__ */ e.jsx(r, { props: G }),
-      s === "datetime-local" && /* @__PURE__ */ e.jsx(r, { props: Y }),
-      s === "radio" && /* @__PURE__ */ e.jsx(r, { props: J }),
-      s === "checkbox" && /* @__PURE__ */ e.jsx(r, { props: X }),
-      s === "select" && /* @__PURE__ */ e.jsx(r, { props: V }),
-      s === "textarea" && /* @__PURE__ */ e.jsx(r, { props: $ })
+      s === "text" && /* @__PURE__ */ e.jsx(r, { props: q }),
+      s === "email" && /* @__PURE__ */ e.jsx(r, { props: H }),
+      s === "tel" && /* @__PURE__ */ e.jsx(r, { props: M }),
+      s === "url" && /* @__PURE__ */ e.jsx(r, { props: O }),
+      s === "password" && /* @__PURE__ */ e.jsx(r, { props: U }),
+      s === "number" && /* @__PURE__ */ e.jsx(r, { props: z }),
+      s === "date" && /* @__PURE__ */ e.jsx(r, { props: B }),
+      s === "time" && /* @__PURE__ */ e.jsx(r, { props: W }),
+      s === "datetime-local" && /* @__PURE__ */ e.jsx(r, { props: L }),
+      s === "radio" && /* @__PURE__ */ e.jsx(r, { props: Y }),
+      s === "checkbox" && /* @__PURE__ */ e.jsx(r, { props: K }),
+      s === "select" && /* @__PURE__ */ e.jsx(r, { props: G }),
+      s === "textarea" && /* @__PURE__ */ e.jsx(r, { props: J })
     ] })
   ] });
 }
-function Z() {
+function V() {
   return /* @__PURE__ */ e.jsxs(e.Fragment, { children: [
     /* @__PURE__ */ e.jsx("span", { className: "PRIdeclare", children: "const" }),
     " ",
@@ -1430,9 +1119,9 @@ function Z() {
 `
   ] });
 }
-function ee() {
+function $() {
   return /* @__PURE__ */ e.jsxs("p", { className: "ramon__ide", children: [
-    /* @__PURE__ */ e.jsx(Z, {}),
+    /* @__PURE__ */ e.jsx(V, {}),
     /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "<form" }),
     " ",
     /* @__PURE__ */ e.jsx("span", { className: "PRIattribute", children: "ref" }),
@@ -1545,7 +1234,7 @@ function ee() {
     /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "</form>" })
   ] });
 }
-function se() {
+function Q() {
   return /* @__PURE__ */ e.jsxs("p", { className: "ramon__ide", children: [
     /* @__PURE__ */ e.jsx("span", { className: "PRIdeclare", children: "const" }),
     " ",
@@ -1586,7 +1275,43 @@ function se() {
     /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: ")" })
   ] });
 }
-function ae() {
+function Z() {
+  return /* @__PURE__ */ e.jsxs(e.Fragment, { children: [
+    /* @__PURE__ */ e.jsx("span", { className: "PRIdeclare", children: "const" }),
+    " ",
+    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "data" }),
+    " = ",
+    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: " [" }),
+    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "username, email, confirmEmail, password, confirmPassword" }),
+    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: "]" }),
+    `
+`,
+    `
+`,
+    /* @__PURE__ */ e.jsx("span", { className: "PRIdeclare", children: "const" }),
+    " ",
+    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "objConfig" }),
+    " = ",
+    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: "{" }),
+    `
+`,
+    "  ",
+    /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "configArray:" }),
+    " ",
+    /* @__PURE__ */ e.jsx("span", { className: "PRIvar", children: "data" }),
+    ",",
+    `
+`,
+    "  ",
+    /* @__PURE__ */ e.jsx("span", { className: "PRIsub", children: "isAsync:" }),
+    " ",
+    /* @__PURE__ */ e.jsx("span", { className: "PRIdeclare", children: "false" }),
+    `
+`,
+    /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: "}" })
+  ] });
+}
+function ee() {
   return /* @__PURE__ */ e.jsxs("p", { className: "ramon__ide", children: [
     /* @__PURE__ */ e.jsx("span", { className: "PRIdeclare", children: "const" }),
     " ",
@@ -1610,7 +1335,7 @@ function ae() {
     /* @__PURE__ */ e.jsx("span", { className: "PRIparentheses", children: "}" })
   ] });
 }
-function ne() {
+function se() {
   return /* @__PURE__ */ e.jsxs("p", { className: "ramon__ide", children: [
     /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "<" }),
     /* @__PURE__ */ e.jsx("span", { className: "PRIcomponents", children: "CheckboxInput" }),
@@ -1626,7 +1351,7 @@ function ne() {
     /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "/>" })
   ] });
 }
-function re() {
+function ae() {
   return /* @__PURE__ */ e.jsxs("p", { className: "ramon__ide", children: [
     /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "<form" }),
     " ",
@@ -1748,7 +1473,7 @@ function re() {
     /* @__PURE__ */ e.jsx("span", { className: "PRImarkup", children: "</form>" })
   ] });
 }
-function te() {
+function ne() {
   return /* @__PURE__ */ e.jsxs("p", { className: "ramon__ide", children: [
     /* @__PURE__ */ e.jsx("span", { className: "PRIdeclare", children: "const" }),
     " ",
@@ -1804,7 +1529,7 @@ function te() {
     ] })
   ] });
 }
-function ie() {
+function re() {
   return /* @__PURE__ */ e.jsxs(e.Fragment, { children: [
     /* @__PURE__ */ e.jsxs("p", { className: "ramon__p", children: [
       "The purpose of this library is to let you design any type of form while keeping your components clean and organized, without sacrificing performance or giving up any of React's native features.",
@@ -1815,7 +1540,7 @@ function ie() {
     /* @__PURE__ */ e.jsx("h2", { className: "ramon__h2", children: "Keeping your component organized" }),
     /* @__PURE__ */ e.jsxs("p", { className: "ramon__p", children: [
       "Regarding your file system organization, there are no constraints. You are, of course, free to manage it as you see fit; however, I’d like to suggest a structure below that will not only keep your components clean and organized, but also help you manage your files intuitively and easily.",
-      /* @__PURE__ */ e.jsx(A, {}),
+      /* @__PURE__ */ e.jsx(C, {}),
       "This way,",
       " ",
       /* @__PURE__ */ e.jsx("u", { children: 'you can keep the files containing all the configuration objects for a specific form in the "configs" folder, while storing the functions written for different input types in the "funcs" folder' }),
@@ -1823,17 +1548,17 @@ function ie() {
     ] }),
     /* @__PURE__ */ e.jsx("h2", { className: "ramon__h2", children: "Using the hook" }),
     /* @__PURE__ */ e.jsx("p", { className: "ramon__p", children: `Once you've decided on your file system organization, simply create an array containing all your configuration objects by importing them from the "configs" folder (the order in which you insert them is irrelevant); for example:` }),
-    /* @__PURE__ */ e.jsx("p", { className: "ramon__ide", children: /* @__PURE__ */ e.jsx(R, {}) }),
+    /* @__PURE__ */ e.jsx("p", { className: "ramon__ide", children: /* @__PURE__ */ e.jsx(Z, {}) }),
     /* @__PURE__ */ e.jsxs("p", { className: "ramon__p", children: [
       /* @__PURE__ */ e.jsx("strong", { children: "Be precise with your configuration keys" }),
-      "; the engine expects exactly configArray, isAsync, and i18n. If you misspell configArray, the system will catch the error and show you a generic alert.",
+      "; the engine expects exactly configArray and isAsync. If you misspell configArray, the system will catch the error and show you a generic alert.",
       " ",
       /* @__PURE__ */ e.jsx("u", { children: "However, since the other two keys are optional, I can't help you if you get them wrong" }),
       ": the orchestrator will simply ignore the misspelled key and fall back to its default internal values without warning.",
       /* @__PURE__ */ e.jsx("br", {}),
       "Having clarified this, all you have to do is pass objConfig as a parameter to the hook:"
     ] }),
-    /* @__PURE__ */ e.jsx(se, {}),
+    /* @__PURE__ */ e.jsx(Q, {}),
     /* @__PURE__ */ e.jsxs("p", { className: "ramon__p", children: [
       "To use the reset functions, you'll need to wrap them in a handler to integrate them with your UI.",
       /* @__PURE__ */ e.jsx("br", {}),
@@ -1850,7 +1575,7 @@ function ie() {
     ] }),
     /* @__PURE__ */ e.jsx("h2", { className: "ramon__h2", children: "Rendering the inputs" }),
     /* @__PURE__ */ e.jsx("p", { className: "ramon__p", children: 'To render the inputs, simply import the relevant components from the library; you can arrange them as you see fit and apply conditional logic. Keep in mind that, just as you would in React, you need a reactive state to leverage conditional rendering. To achieve this, you must set the "onChange" key in the configuration object to either true (if no validation logic is required) or to a function:' }),
-    /* @__PURE__ */ e.jsx(ee, {}),
+    /* @__PURE__ */ e.jsx($, {}),
     /* @__PURE__ */ e.jsxs("p", { className: "ramon__p", children: [
       /* @__PURE__ */ e.jsx("u", { children: "You are not required to attach a ref to the entire form, but I highly recommend doing so for two main reasons" }),
       ": mass resets and the submission process. Regarding resets even though you could handle every single input as controlled without any lag, it is still preferable to use a granular approach, employing controlled inputs only where strictly necessary.",
@@ -1888,7 +1613,7 @@ function ie() {
     ] }),
     /* @__PURE__ */ e.jsx("h2", { className: "ramon__h2", children: "Configuration object boilerplate" }),
     /* @__PURE__ */ e.jsx("p", { className: "ramon__p", children: "Take a close look at the structure of the configuration objects below: you will notice that all the keys and naming conventions follow standard HTML. There is nothing new or different to learn, if you know HTML writing these configuration objects will be extremely intuitive." }),
-    /* @__PURE__ */ e.jsx(Q, {}),
+    /* @__PURE__ */ e.jsx(X, {}),
     /* @__PURE__ */ e.jsxs("p", { className: "ramon__p", children: [
       "In any case, if you make a mistake while structuring a configuration object, it's not the end of the world. The hook will simply display a box (instead of the input you were trying to render) listing the errors you made and a brief explanation of how to fix them. In fact, I'll go even further:",
       " ",
@@ -1899,9 +1624,9 @@ function ie() {
       /* @__PURE__ */ e.jsx("u", { children: "instead, create them intentionally malformed" }),
       '. My advice is this: if you want to try rendering a checkbox, for example, import the "CheckboxInput" component and purposely create a malformed object, simply by doing this:'
     ] }),
-    /* @__PURE__ */ e.jsx(ae, {}),
+    /* @__PURE__ */ e.jsx(ee, {}),
     /* @__PURE__ */ e.jsx("p", { className: "ramon__p", children: "And then, of course, include it in your JSX:" }),
-    /* @__PURE__ */ e.jsx(ne, {}),
+    /* @__PURE__ */ e.jsx(se, {}),
     /* @__PURE__ */ e.jsxs("p", { className: "ramon__p", children: [
       /* @__PURE__ */ e.jsx("strong", { children: "This will render the error on your screen along with a button that, when clicked, provides a boilerplate configuration object (including comments) ready to be copied and pasted" }),
       ". Just remember that for radios and checkboxes, everything revolves around the name attribute rather than the id, since we follow standard HTML (as mentioned before).",
@@ -1909,9 +1634,15 @@ function ie() {
       /* @__PURE__ */ e.jsx("u", { children: "For everything else, you already know what to do" }),
       ". Want to change the input design? Use the IDs and handle it via CSS. Need a full form reset? You can use the browser's native method if you've attached a ref to the form (formRef.current.reset()) or just go with a good old, brutal page refresh."
     ] }),
+    /* @__PURE__ */ e.jsx("h2", { className: "ramon__h2", children: "Input Classes and Styling" }),
+    /* @__PURE__ */ e.jsxs("p", { className: "ramon__p", children: [
+      "You can easily customize the styles of your inputs using standard CSS selectors. Since every input has a unique ID, you can target specific elements directly, or select them as child elements of the parent form. You have full flexibility to choose the approach that best fits your needs. The only exception is the character/word counter box for textareas. This is the only part of the JSX that you cannot target via custom IDs. To styled this element, use its pre-defined built-in class:",
+      /* @__PURE__ */ e.jsx("strong", { children: '"ramon__counterContainer"' }),
+      "."
+    ] }),
     /* @__PURE__ */ e.jsx("h2", { className: "ramon__h2", children: "Accessing state and returns values" }),
     /* @__PURE__ */ e.jsx("p", { className: "ramon__p", children: "As for accessing the values of controlled components, simply call them using standard JS syntax; for example, to conditionally show certain fields, you can do it like this:" }),
-    /* @__PURE__ */ e.jsx(re, {}),
+    /* @__PURE__ */ e.jsx(ae, {}),
     /* @__PURE__ */ e.jsxs("p", { className: "ramon__p", children: [
       'Similarly, to access the return values of your validation functions, you can use "',
       /* @__PURE__ */ e.jsx("strong", { children: "fields.username.returns.onChange" }),
@@ -1919,7 +1650,7 @@ function ie() {
       /* @__PURE__ */ e.jsx("br", {}),
       "If you need functions to handle the supported events (onChange, onBlur, onFocus, and onKeyDown), you just have to map them in the configuration object; they will automatically receive the updated state value, along with any specific return value you have defined within your validation logic:"
     ] }),
-    /* @__PURE__ */ e.jsx(te, {}),
+    /* @__PURE__ */ e.jsx(ne, {}),
     /* @__PURE__ */ e.jsxs("p", { className: "ramon__p", children: [
       "or whatever other validation logic you might need.",
       /* @__PURE__ */ e.jsx("br", {}),
@@ -1928,13 +1659,13 @@ function ie() {
       /* @__PURE__ */ e.jsx("u", { children: "the configArray should remain static during the component's lifecycle to preserve the deterministic alignment of the engine" }),
       ".",
       /* @__PURE__ */ e.jsx("br", {}),
-      /* @__PURE__ */ e.jsx("strong", { children: "The only exceptions are when you need to fetch configuration objects asynchronously or handle i18n (language changes)" }),
-      ". For these scenarios, you'll find a dedicated, simple workflow explained in the specific tabs of this documentation.The only case where configArray can be managed dynamically is if you need to fetch configuration objects; in that case, you'll just need to follow a couple of extra small steps, nothing complicated. So, what’s next? If you want one last piece of advice, do this: in the JSX where you are rendering the starter kit, right above that line, create your first form. Play around with it, make mistakes, and copy the configuration objects you find in the console. This way, you’ll see firsthand how simple it is to design a form with ramon-form-sdude."
+      /* @__PURE__ */ e.jsx("strong", { children: "The only exceptions are when you need to fetch configuration objects asynchronously" }),
+      ". For this scenario, you'll find a dedicated, simple workflow explained in the specific tabs of this documentation.The only case where configArray can be managed dynamically is if you need to fetch configuration objects; in that case, you'll just need to follow a couple of extra small steps, nothing complicated. So, what’s next? If you want one last piece of advice, do this: in the JSX where you are rendering the starter kit, right above that line, create your first form. Play around with it, make mistakes, and copy the configuration objects you find in the console. This way, you’ll see firsthand how simple it is to design a form with ramon-form-sdude."
     ] }),
     /* @__PURE__ */ e.jsx("p", { className: "ramon__p" })
   ] });
 }
-function le() {
+function te() {
   return /* @__PURE__ */ e.jsxs("p", { className: "ramon__ide", children: [
     /* @__PURE__ */ e.jsx("span", { className: "PRIdeclare", children: "const" }),
     " ",
@@ -2042,7 +1773,7 @@ function le() {
 `
   ] });
 }
-function ce() {
+function ie() {
   return /* @__PURE__ */ e.jsxs(e.Fragment, { children: [
     /* @__PURE__ */ e.jsxs("p", { className: "ramon__p", children: [
       "As explained in the synchronous configuration tab, one of the main advantages of using the hook is the ability to create complex and heavy forms while maintaining high order within the component, all without having to manage states yourself. However, this does not mean you cannot use the input rendering components (TextInput, EmailInput, etc.) as simple UI components.",
@@ -2058,7 +1789,7 @@ function ce() {
       /* @__PURE__ */ e.jsx("u", { children: "Below is a simple example of how to structure your configuration objects for this case" }),
       ", though a simple console.log is enough to analyze the structure of the configuration object that the various components receive."
     ] }),
-    /* @__PURE__ */ e.jsx(le, {}),
+    /* @__PURE__ */ e.jsx(te, {}),
     /* @__PURE__ */ e.jsxs("p", { className: "ramon__p", children: [
       "Even in this case, the only mandatory fields are those related to id and type;",
       " ",
@@ -2067,20 +1798,20 @@ function ce() {
     ] })
   ] });
 }
-function oe({ toggle: s, page: a, setToggle: n }) {
+function ce({ toggle: s, page: a, setToggle: n }) {
   return /* @__PURE__ */ e.jsxs(e.Fragment, { children: [
     /* @__PURE__ */ e.jsxs("div", { className: "ramon__minimize", onClick: () => n(!s), children: [
       s ? "HIDE" : "SHOW",
       " STARTER KIT"
     ] }),
-    s && /* @__PURE__ */ e.jsx("div", { children: a === "sync" && /* @__PURE__ */ e.jsx(ie, {}) }),
-    s && /* @__PURE__ */ e.jsx("div", { children: a === "async" && /* @__PURE__ */ e.jsx(_, {}) }),
-    s && /* @__PURE__ */ e.jsx("div", { children: a === "i18n" && /* @__PURE__ */ e.jsx(S, {}) }),
-    s && /* @__PURE__ */ e.jsx("div", { children: a === "uiMode" && /* @__PURE__ */ e.jsx(ce, {}) }),
-    s && /* @__PURE__ */ e.jsx("div", { children: a === "doc" && /* @__PURE__ */ e.jsx(T, {}) })
+    s && /* @__PURE__ */ e.jsx("div", { children: a === "sync" && /* @__PURE__ */ e.jsx(re, {}) }),
+    s && /* @__PURE__ */ e.jsx("div", { children: a === "async" && /* @__PURE__ */ e.jsx(k, {}) }),
+    s && /* @__PURE__ */ e.jsx("div", { children: a === "i18n" && /* @__PURE__ */ e.jsx(T, {}) }),
+    s && /* @__PURE__ */ e.jsx("div", { children: a === "uiMode" && /* @__PURE__ */ e.jsx(ie, {}) }),
+    s && /* @__PURE__ */ e.jsx("div", { children: a === "doc" && /* @__PURE__ */ e.jsx(_, {}) })
   ] });
 }
-const me = `
+const le = `
 
 .ramonContainer {
   padding: 10px 25px;
@@ -2273,37 +2004,37 @@ color: #AF00DB;
 }
 
 `;
-function pe() {
-  const [s, a] = j(!0), [n, t] = j("sync"), i = ["sync", "async", "i18n", "uiMode", "doc"], m = [
+function me() {
+  const [s, a] = j(!0), [n, t] = j("sync"), i = ["sync", "async", "i18n", "uiMode", "doc"], h = [
     "Synchronous configuration",
     "Asynchronous configuration",
     "I18n",
     "Ui mode: standalone",
     "How it works"
   ];
-  return y(() => {
-    const l = new CSSStyleSheet();
-    return l.replaceSync(me), document.adoptedStyleSheets = [...document.adoptedStyleSheets, l], () => {
+  return P(() => {
+    const c = new CSSStyleSheet();
+    return c.replaceSync(le), document.adoptedStyleSheets = [...document.adoptedStyleSheets, c], () => {
       document.adoptedStyleSheets = document.adoptedStyleSheets.filter(
-        (c) => c !== l
+        (l) => l !== c
       );
     };
   }, []), /* @__PURE__ */ e.jsxs("div", { className: "ramonContainer", children: [
     s && /* @__PURE__ */ e.jsxs("div", { className: "ramon__starterKit", children: [
       /* @__PURE__ */ e.jsx("h1", { className: "ramon__h1", children: "Thank you for choosing ramon-form-sdude!" }),
-      /* @__PURE__ */ e.jsx("div", { className: "ramon__pagesContainer", children: i.map((l, c) => /* @__PURE__ */ e.jsx(
+      /* @__PURE__ */ e.jsx("div", { className: "ramon__pagesContainer", children: i.map((c, l) => /* @__PURE__ */ e.jsx(
         "div",
         {
-          className: `ramon__pages ${n === l ? "ramon__activePage" : ""}`,
-          onClick: () => t(l),
-          children: m[c]
+          className: `ramon__pages ${n === c ? "ramon__activePage" : ""}`,
+          onClick: () => t(c),
+          children: h[l]
         },
-        l
+        c
       )) })
     ] }),
-    /* @__PURE__ */ e.jsx(oe, { page: n, toggle: s, setToggle: a })
+    /* @__PURE__ */ e.jsx(ce, { page: n, toggle: s, setToggle: a })
   ] });
 }
 export {
-  pe as StarterKit
+  me as StarterKit
 };

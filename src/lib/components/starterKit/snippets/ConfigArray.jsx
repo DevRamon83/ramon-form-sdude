@@ -17,9 +17,8 @@ export default function ConfigArray() {
       &nbsp;&nbsp;<span className="PRIsub">configArray:</span>&nbsp;
       <span className="PRIvar">data</span>,{"\n"}
       &nbsp;&nbsp;<span className="PRIsub">isAsync:</span>&nbsp;
-      <span className="PRIdeclare">false</span>,{"\n"}
-      &nbsp;&nbsp;<span className="PRIsub">i18n:</span>&nbsp;
-      <span className="PRIvar">lang</span>,{"\n"}
+      <span className="PRIdeclare">false</span>
+      {"\n"}
       <span className="PRIparentheses">{"}"}</span>
     </>
   );

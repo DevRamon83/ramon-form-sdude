@@ -8,7 +8,7 @@ We prioritize useMemo over React.memo because, in ultra-intensive scenarios
 with 3000+ controlled inputs, the overhead of React's high-level reconciliation 
 is slower than our targeted reference-based memoization.
 */
-function SelectInput({ dataField, isAsync, i18n }) {
+function SelectInput({ dataField, isAsync }) {
   return useMemo(() => {
     const component = <InputSelect dataField={dataField} />;
 
@@ -17,7 +17,7 @@ function SelectInput({ dataField, isAsync, i18n }) {
     ) : (
       <RenderGate component={component} dataField={dataField} />
     );
-  }, [dataField?.state?.value, i18n]);
+  }, [dataField?.state?.value]);
 }
 
 export default SelectInput;
