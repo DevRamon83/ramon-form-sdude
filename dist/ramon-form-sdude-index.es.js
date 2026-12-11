@@ -880,7 +880,7 @@ const Y = (e) => {
   const n = e.id ? e.id : e.name;
   return Ce(n, !0) ? "invalid" : n;
 }, ot = (e, n, t) => {
-  const { ensureId: s, coords: o } = e, r = n.options ? n.options.ids : [];
+  const { ensureId: s, coords: o } = e, r = n.options?.ids ?? [];
   for (let i = 0; i < r.length; i++) {
     const a = s.has(r[i]);
     s.add(r[i]), a && o.push({

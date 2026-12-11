@@ -37,7 +37,7 @@ const idDefiner = (element) => {
 /** @internal - Tracks nested IDs within group-based inputs (Radio/Checkbox) */
 const groupTracker = (checkers, element, index) => {
   const { ensureId, coords } = checkers;
-  const ids = element.options ? element.options.ids : [];
+  const ids = element.options?.ids ?? [];
 
   for (let i = 0; i < ids.length; i++) {
     const isDuplicate = ensureId.has(ids[i]);
