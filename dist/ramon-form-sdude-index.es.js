@@ -793,7 +793,7 @@ const Y = (e) => {
   const s = "groupsLogic";
   n[s] || ve(n, s, "groupsConfig");
   const r = e.name, i = n[s];
-  i.errors.push(!1);
+  i.errors.push(!1), i.errorData.push("clean");
   const a = i.SSOT.length, c = {
     options: e.options,
     customLogic: n,
