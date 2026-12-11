@@ -36,6 +36,7 @@ export const groupsParser = (element, customLogic, position) => {
 
   // Pre-emptively align the errors array before pushing to SSOT
   logicObj.errors.push(false);
+  logicObj.errorData.push("clean");
 
   // name has not been pushed to SSOT yet;
   // the next index corresponds to the current array length
