@@ -15,10 +15,13 @@ export const uniqueIdGuard = (coords, configArray, customLogic) => {
     const logicObj = customLogic[logicKey];
     const element = configArray[position];
     const idFallback = defineId(element);
-    const index = logicObj.SSOT.indexOf(idFallback);
     const errorMsg = nidificate ? optionMsg(coords[i]) : "id is duplicated";
     const caller = nidificate ? "option" : idFallback;
 
-    duplicationError(logicObj, caller, errorMsg, index);
+    logicObj.SSOT.forEach((item, index) => {
+      if (item === idFallback) {
+        duplicationError(logicObj, caller, errorMsg, index);
+      }
+    });
   }
 };
