@@ -1,11 +1,11 @@
 import { j as l, v as ye, g as ke, p as Oe, f as Re } from "./validTypes-BIzwwAsG.js";
-import { useMemo as S, useState as J, useRef as $e } from "react";
+import { useMemo as C, useState as J, useRef as $e } from "react";
 const ge = ({ dataField: e }) => {
   const n = e.state || {}, t = e.handlers || {}, { options: s, required: o, type: r, title: i, name: a } = e.config, { value: c } = n, { onChange: u, onBlur: d, onFocus: p, onKeyDown: f } = t, h = u || (() => {
-  }), k = d || (() => {
-  }), y = p || (() => {
-  }), g = f || (() => {
-  }), b = r === "checkbox" && s.ids.length === 1 ? o : null, F = r === "radio" ? o : b;
+  }), y = d || (() => {
+  }), g = p || (() => {
+  }), x = f || (() => {
+  }), T = r === "checkbox" && s.ids.length === 1 ? o : null, F = r === "radio" ? o : T;
   return /* @__PURE__ */ l.jsxs(l.Fragment, { children: [
     i && /* @__PURE__ */ l.jsx("div", { className: "", children: i }),
     s.ids.map((N, se) => /* @__PURE__ */ l.jsxs("div", { children: [
@@ -17,9 +17,9 @@ const ge = ({ dataField: e }) => {
           required: F,
           name: a,
           checked: r === "checkbox" ? c[N] : c === N,
-          onBlur: k,
-          onFocus: y,
-          onKeyDown: g,
+          onBlur: y,
+          onFocus: g,
+          onKeyDown: x,
           onChange: h,
           value: N
         }
@@ -55,7 +55,7 @@ const ge = ({ dataField: e }) => {
   
   // Accessing the real-time value of the 'username' field:
   console.log(fields.username.states.value); 
-`, C = () => {
+`, I = () => {
   console.group(
     "%c 💡 SDUDE PROFESSIONAL TIPS ",
     "background: #FF9800; color: white; padding: 2px; border-radius: 2px;"
@@ -69,7 +69,7 @@ const ge = ({ dataField: e }) => {
     "%c3) Data Access & State Retrieval",
     "color: #2196F3; font-weight: bold;"
   ), console.log(`%c${Ne}`, "color: #555; font-family: monospace;"), console.groupEnd(), console.groupEnd();
-}, I = `
+}, v = `
        required: true,      // Optional: Set to 'true' to make this field mandatory (remove if not needed)
        onChange: yourFunc,  // Optional: Event handler function, set to 'true' for a controlled input, or remove/set to 'false' for uncontrolled
        onBlur: yourFunc,    // Optional: Event handler function (remove if not needed)
@@ -82,26 +82,26 @@ const ge = ({ dataField: e }) => {
         },
       type: "checkbox",                         // Required: Defines a checkbox input
       title: "What are your hobbies?",          // Optional: The title of your checkbox
-      name: "hobbies",                          // Required: This name becomes the key in the 'groups' object ${I}
+      name: "hobbies",                          // Required: This name becomes the key in the 'groups' object ${v}
       }`, Ae = `{
        id: "myDateField",           // Required: This ID becomes the key in the 'fields' object
        type: "date",                // Required: Defines a date input
        label: "Date",               // Optional: UI label (remove if not needed)
        min: "2024-01-01",           // Optional: Format YYYY-MM-DD
        max: "2025-12-31",           // Optional: Format YYYY-MM-DD
-       step: 1,                     // Optional: Interval in days (e.g., "7" for weekly) ${I}
+       step: 1,                     // Optional: Interval in days (e.g., "7" for weekly) ${v}
        }`, Ue = `{
        id: "myDateTimeField",       // Required: This ID becomes the key in the 'fields' object
        type: "datetime-local",      // Required: Defines a datetime-local input
        label: "Date and Time",      // Optional: UI label (remove if not needed)
        min: "2024-01-01T00:00",     // Format: YYYY-MM-DDTHH:mm (The 'T' is mandatory)
        max: "2025-12-31T23:59",     // Format: YYYY-MM-DDTHH:mm
-       step: 60,                    // Unit: SECONDS. 60 = 1 minute (default), 3600 = 1 hour, 1 = allow seconds ${I}
+       step: 60,                    // Unit: SECONDS. 60 = 1 minute (default), 3600 = 1 hour, 1 = allow seconds ${v}
        }`, Be = `{
        id: "myEmailField",                // Required: This ID becomes the key in the 'fields' object
        type: "email",                     // Required: Defines an email input
        label: "Email",                    // Optional: UI label (remove if not needed)
-       placeholder: "example@mail.com",   // Optional: Input placeholder ${I}
+       placeholder: "example@mail.com",   // Optional: Input placeholder ${v}
        }`, Me = `{
        id: "myNumField",                // Required: This ID becomes the key in the 'fields' object
        type: "number",                  // Required: Defines a number input
@@ -109,12 +109,12 @@ const ge = ({ dataField: e }) => {
        placeholder: "Enter a number",   // Optional: Input placeholder
        min: 0,                          // Optional: Minimum value
        max: 100,                        // Optional: Maximum value
-       step: 1,                         // Optional: Interval (e.g., "0.01" for decimals) ${I}
+       step: 1,                         // Optional: Interval (e.g., "0.01" for decimals) ${v}
        }`, je = `{
        id: "myPasswordField",            // Required: This ID becomes the key in the 'fields' object
        type: "password",                 // Required: Defines a password input
        label: "Your Password",           // Optional: UI label
-       placeholder: "Enter password",    // Optional: Input placeholder ${I}
+       placeholder: "Enter password",    // Optional: Input placeholder ${v}
        }`, Ve = `{
       options: {
       ids: ["music", "movie", "fitness"],       // required: Ids must be unique
@@ -122,23 +122,23 @@ const ge = ({ dataField: e }) => {
         },
       type: "radio",                            // Required: Defines a radio input
       title: "What are your hobbies?",          // Optional: The title of your radio
-      name: "hobbies",                          // Required: This name becomes the key in the 'groups' object ${I}
+      name: "hobbies",                          // Required: This name becomes the key in the 'groups' object ${v}
       }`, Le = `{
     id: "myAccount",                            // Required: This ID becomes the key in the 'selects' object
     type: "select",                             // Required: Defines a select input      
     options: ["teacher", "student"],            // Required: Must be unique among themselves
     labels: ["teacher", "student"],             // Required: Labels and options must be aligned
-    label: "Choose account type",               // Optional: UI label (remove if not needed) ${I}
+    label: "Choose account type",               // Optional: UI label (remove if not needed) ${v}
     }`, Pe = `{
        id: "myTelField",                 // Required: This ID becomes the key in the 'fields' object
        type: "tel",                      // Required: Defines a tel input
        label: "Your phone number",       // Optional: UI label (remove if not needed)
-       placeholder: "+1 123 456 7890",   // Optional: Input placeholder ${I}
+       placeholder: "+1 123 456 7890",   // Optional: Input placeholder ${v}
        }`, Ke = `{
        id: "myTextField",               // Required: This ID becomes the key in the 'fields' object
        type: "text",                    // Required: Defines a text input
        label: "Username",               // Optional: UI label (remove if not needed)
-       placeholder: "Enter username",   // Optional: Input placeholder ${I}
+       placeholder: "Enter username",   // Optional: Input placeholder ${v}
        }`, Ge = `{
        id: "myTextareaField",       // Required: This ID becomes the key in the 'textareas' object
        type: "textarea",            // Required: Defines a textarea input
@@ -148,19 +148,19 @@ const ge = ({ dataField: e }) => {
        cols: 50,                    // Optional: Number of average characters per line
        counterLabel: "Max Chars"    // Optional: UI label for counter
        maxChars: 500,               // Optional: Set a char limit and counter (Mutually exclusive with maxWords)
-       maxWords: 100,               // Optional: Set a word limit and counter (Mutually exclusive with maxChars) ${I}
+       maxWords: 100,               // Optional: Set a word limit and counter (Mutually exclusive with maxChars) ${v}
        }`, He = `{
       id: "myTimeField",           // Required: This ID becomes the key in the 'fields' object
       type: "time",                // Required: Defines a time input
       label: "Time",               // Optional: UI label
       min: "09:00",                // Format: HH:mm (24-hour clock)
       max: "18:00",                // Format: HH:mm
-      step: 60,                    // Unit: SECONDS. 60 = 1 min (default), 3600 = 1 hour, 1 = allow seconds ${I}
+      step: 60,                    // Unit: SECONDS. 60 = 1 min (default), 3600 = 1 hour, 1 = allow seconds ${v}
       }`, Ye = `{
        id: "myUrlField",                    // Required: This ID becomes the key in the 'fields' object
        type: "url",                         // Required: Defines a URL input
        label: "Your Website",               // Optional: UI label
-       placeholder: "https://example.com",  // Optional: Input placeholder (example format) ${I}
+       placeholder: "https://example.com",  // Optional: Input placeholder (example format) ${v}
       }`, We = (e) => {
   switch (e) {
     case "myTextField":
@@ -193,7 +193,7 @@ const ge = ({ dataField: e }) => {
     case "myTimeField":
       return { title: "TIME INPUT CONFIGURATION", input: "TimeInput" };
   }
-}, v = (e, n, t) => {
+}, D = (e, n, t) => {
   const s = We(n);
   console.groupCollapsed(
     `%c 🚀 SDUDE QUICKSTART: ${s.title} `,
@@ -219,44 +219,44 @@ const ge = ({ dataField: e }) => {
     "color: #333; font-family: 'Courier New', monospace; line-height: 1.5; font-size: 12px;"
   ), console.groupEnd();
 }, ze = () => `
-${v(qe, "myCheckboxGroup", "groups")}
-${C()}
+${D(qe, "myCheckboxGroup", "groups")}
+${I()}
 `, Xe = () => `
-${v(Ae, "myDateField", "fields")}
-${C()}
+${D(Ae, "myDateField", "fields")}
+${I()}
 `, _e = () => `
-${v(Ue, "myDatetimeField", "fields")}
-${C()}
+${D(Ue, "myDatetimeField", "fields")}
+${I()}
 `, Je = () => `
-${v(Be, "myEmailField", "fields")}
-${C()}
+${D(Be, "myEmailField", "fields")}
+${I()}
 `, Qe = () => `
-${v(Me, "myNumberField", "fields")}
-${C()}
+${D(Me, "myNumberField", "fields")}
+${I()}
 `, Ze = () => `
-${v(je, "myPasswordField", "fields")}
-${C()}
+${D(je, "myPasswordField", "fields")}
+${I()}
 `, en = () => `
-${v(Ve, "myRadioGroup", "groups")}
-${C()}
+${D(Ve, "myRadioGroup", "groups")}
+${I()}
 `, nn = () => `
-${v(Le, "mySelect", "selects")}
-${C()}
+${D(Le, "mySelect", "selects")}
+${I()}
 `, tn = () => `
-${v(Pe, "myTelField", "fields")}
-${C()}
+${D(Pe, "myTelField", "fields")}
+${I()}
 `, sn = () => `
-${v(Ge, "myTextarea", "textareas")}
-${C()}
+${D(Ge, "myTextarea", "textareas")}
+${I()}
 `, on = () => `
-${v(Ke, "myTextField", "fields")}
-${C()}
+${D(Ke, "myTextField", "fields")}
+${I()}
 `, rn = () => `
-${v(He, "myTimeField", "fields")}
-${C()}
+${D(He, "myTimeField", "fields")}
+${I()}
 `, an = () => `
-${v(Ye, "myUrlField", "fields")}
-${C()}
+${D(Ye, "myUrlField", "fields")}
+${I()}
 `, xe = {
   checkbox: ze,
   date: Xe,
@@ -272,7 +272,7 @@ ${C()}
   time: rn,
   url: an
 };
-function D({ isAsync: e, dataField: n }) {
+function w({ isAsync: e, dataField: n }) {
   if (e) return;
   const t = {
     border: "2px solid red",
@@ -326,7 +326,7 @@ function ln({ dataField: e }) {
     borderRadius: "5px",
     padding: "15px 25px 10px 25px",
     marginBottom: "20px"
-  }, k = {
+  }, y = {
     backgroundColor: "black",
     display: "inline",
     color: "white",
@@ -336,7 +336,7 @@ function ln({ dataField: e }) {
     fontWeight: "bold",
     borderRadius: "5px",
     cursor: "pointer"
-  }, y = /* @__PURE__ */ l.jsxs(l.Fragment, { children: [
+  }, g = /* @__PURE__ */ l.jsxs(l.Fragment, { children: [
     "The configuration object for ",
     /* @__PURE__ */ l.jsx("strong", { children: o.toUpperCase() }),
     " ",
@@ -345,43 +345,43 @@ function ln({ dataField: e }) {
     " in the following ",
     u,
     ":"
-  ] }), g = (x) => {
-    x.preventDefault();
-    const b = xe[t];
-    b();
+  ] }), x = (b) => {
+    b.preventDefault();
+    const T = xe[t];
+    T();
   };
   return /* @__PURE__ */ l.jsxs("div", { style: { ...h }, children: [
-    f ? p : y,
-    /* @__PURE__ */ l.jsx("ol", { style: { textAlign: "left" }, children: r.map((x, b) => /* @__PURE__ */ l.jsxs("li", { children: [
-      /* @__PURE__ */ l.jsx("strong", { children: x.toUpperCase() }),
+    f ? p : g,
+    /* @__PURE__ */ l.jsx("ol", { style: { textAlign: "left" }, children: r.map((b, T) => /* @__PURE__ */ l.jsxs("li", { children: [
+      /* @__PURE__ */ l.jsx("strong", { children: b.toUpperCase() }),
       ": ",
-      i[b]
-    ] }, `${x}-${b}`)) }),
+      i[T]
+    ] }, `${b}-${T}`)) }),
     d && /* @__PURE__ */ l.jsxs("p", { children: [
       /* @__PURE__ */ l.jsxs("strong", { style: { color: "red" }, children: [
         /* @__PURE__ */ l.jsx("u", { children: "Need help with the configuration" }),
         "?"
       ] }),
-      /* @__PURE__ */ l.jsx("span", { style: { ...k }, onClick: g, children: "Click here" }),
+      /* @__PURE__ */ l.jsx("span", { style: { ...y }, onClick: x, children: "Click here" }),
       "and check the console"
     ] })
   ] });
 }
-function w({ component: e, dataField: n }) {
+function k({ component: e, dataField: n }) {
   return n.error ? /* @__PURE__ */ l.jsx(ln, { dataField: n }) : e;
 }
 function Ut({ dataField: e, isAsync: n }) {
-  return S(() => {
+  return C(() => {
     const t = /* @__PURE__ */ l.jsx(ge, { dataField: e });
-    return e ? /* @__PURE__ */ l.jsx(w, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(D, { isAsync: n });
+    return e ? /* @__PURE__ */ l.jsx(k, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(w, { isAsync: n });
   }, [e?.state?.value]);
 }
 const E = ({ dataField: e, async: n }) => {
   const t = e.state || {}, s = e.handlers || {}, { id: o, label: r } = e.config, { value: i } = t, { onChange: a, onBlur: c, onFocus: u, onKeyDown: d } = s, p = a || (() => {
   }), f = c || (() => {
   }), h = u || (() => {
-  }), k = d || (() => {
-  }), y = {
+  }), y = d || (() => {
+  }), g = {
     required: e.config.required,
     type: e.config.type,
     placeholder: e.config.placeholder,
@@ -393,52 +393,52 @@ const E = ({ dataField: e, async: n }) => {
     autoComplete: e.config.autoComplete,
     onBlur: f,
     onFocus: h,
-    onKeyDown: k
+    onKeyDown: y
   };
-  return a && (y.onChange = p, y.value = i || ""), e.error && n ? null : /* @__PURE__ */ l.jsxs(l.Fragment, { children: [
+  return a && (g.onChange = p, g.value = i || ""), e.error && n ? null : /* @__PURE__ */ l.jsxs(l.Fragment, { children: [
     /* @__PURE__ */ l.jsx("label", { htmlFor: o, children: r }),
-    /* @__PURE__ */ l.jsx("input", { ...y })
+    /* @__PURE__ */ l.jsx("input", { ...g })
   ] });
 };
 function Bt({ dataField: e, isAsync: n }) {
-  return S(() => {
+  return C(() => {
     const t = /* @__PURE__ */ l.jsx(E, { dataField: e });
-    return e ? /* @__PURE__ */ l.jsx(w, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(D, { isAsync: n });
+    return e ? /* @__PURE__ */ l.jsx(k, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(w, { isAsync: n });
   }, [e?.state?.value]);
 }
 function Mt({ dataField: e, isAsync: n }) {
-  return S(() => {
+  return C(() => {
     const t = /* @__PURE__ */ l.jsx(E, { dataField: e });
-    return e ? /* @__PURE__ */ l.jsx(w, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(D, { isAsync: n });
+    return e ? /* @__PURE__ */ l.jsx(k, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(w, { isAsync: n });
   }, [e?.state?.value]);
 }
 function jt({ dataField: e, isAsync: n }) {
-  return S(() => {
+  return C(() => {
     const t = /* @__PURE__ */ l.jsx(E, { dataField: e });
-    return e ? /* @__PURE__ */ l.jsx(w, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(D, { isAsync: n });
+    return e ? /* @__PURE__ */ l.jsx(k, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(w, { isAsync: n });
   }, [e?.state?.value]);
 }
 function Vt({ dataField: e, isAsync: n }) {
-  return S(() => {
+  return C(() => {
     const t = /* @__PURE__ */ l.jsx(E, { dataField: e });
-    return e ? /* @__PURE__ */ l.jsx(w, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(D, { isAsync: n });
+    return e ? /* @__PURE__ */ l.jsx(k, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(w, { isAsync: n });
   }, [e?.state?.value]);
 }
 function Lt({ dataField: e, isAsync: n }) {
-  return S(() => {
+  return C(() => {
     const t = /* @__PURE__ */ l.jsx(E, { dataField: e });
-    return e ? /* @__PURE__ */ l.jsx(w, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(D, { isAsync: n });
+    return e ? /* @__PURE__ */ l.jsx(k, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(w, { isAsync: n });
   }, [e?.state?.value]);
 }
 function Pt({ dataField: e, isAsync: n }) {
-  return S(() => {
+  return C(() => {
     const t = /* @__PURE__ */ l.jsx(ge, { dataField: e });
-    return e ? /* @__PURE__ */ l.jsx(w, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(D, { isAsync: n });
+    return e ? /* @__PURE__ */ l.jsx(k, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(w, { isAsync: n });
   }, [e?.state?.value]);
 }
 const cn = ({ dataField: e }) => {
   const n = e.state || {}, t = e.handlers || {}, { options: s, id: o, labels: r, label: i, required: a } = e.config, { value: c } = n, { onChange: u, onBlur: d, onFocus: p, onKeyDown: f } = t, h = u || (() => {
-  }), x = {
+  }), b = {
     required: a,
     name: o,
     id: o,
@@ -449,21 +449,21 @@ const cn = ({ dataField: e }) => {
     onKeyDown: f || (() => {
     })
   };
-  return u && (x.onChange = h, x.value = c || ""), /* @__PURE__ */ l.jsxs(l.Fragment, { children: [
+  return u && (b.onChange = h, b.value = c || ""), /* @__PURE__ */ l.jsxs(l.Fragment, { children: [
     i && /* @__PURE__ */ l.jsx("label", { htmlFor: o, children: i }),
-    /* @__PURE__ */ l.jsx("select", { ...x, children: s.map((b, F) => /* @__PURE__ */ l.jsx("option", { value: b, children: r[F] }, b)) })
+    /* @__PURE__ */ l.jsx("select", { ...b, children: s.map((T, F) => /* @__PURE__ */ l.jsx("option", { value: T, children: r[F] }, T)) })
   ] });
 };
 function Kt({ dataField: e, isAsync: n }) {
-  return S(() => {
+  return C(() => {
     const t = /* @__PURE__ */ l.jsx(cn, { dataField: e });
-    return e ? /* @__PURE__ */ l.jsx(w, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(D, { isAsync: n });
+    return e ? /* @__PURE__ */ l.jsx(k, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(w, { isAsync: n });
   }, [e?.state?.value]);
 }
 function Gt({ dataField: e, isAsync: n }) {
-  return S(() => {
+  return C(() => {
     const t = /* @__PURE__ */ l.jsx(E, { dataField: e });
-    return e ? /* @__PURE__ */ l.jsx(w, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(D, { isAsync: n });
+    return e ? /* @__PURE__ */ l.jsx(k, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(w, { isAsync: n });
   }, [e?.state?.value]);
 }
 function un({ label: e, value: n, max: t, charsType: s }) {
@@ -481,10 +481,10 @@ function un({ label: e, value: n, max: t, charsType: s }) {
 }
 function dn({ dataField: e }) {
   const n = e.state || {}, t = e.handlers || {}, { id: s, counterLabel: o, maxChars: r, maxWords: i, label: a } = e.config, { value: c } = n, { onChange: u, onBlur: d, onFocus: p, onKeyDown: f } = t, h = u || (() => {
-  }), k = d || (() => {
-  }), y = p || (() => {
-  }), g = f || (() => {
-  }), x = r || i, b = r || !1, F = {
+  }), y = d || (() => {
+  }), g = p || (() => {
+  }), x = f || (() => {
+  }), b = r || i, T = r || !1, F = {
     required: e.config.required,
     placeholder: e.config.placeholder,
     rows: e.config.rows,
@@ -492,48 +492,48 @@ function dn({ dataField: e }) {
     id: e.config.id,
     name: e.config.id,
     autoComplete: e.config.autoComplete,
-    onBlur: k,
-    onFocus: y,
-    onKeyDown: g,
+    onBlur: y,
+    onFocus: g,
+    onKeyDown: x,
     spellCheck: !1,
     maxLength: r
   };
   return u && (F.onChange = h, F.value = c || ""), /* @__PURE__ */ l.jsxs(l.Fragment, { children: [
     a && /* @__PURE__ */ l.jsx("label", { htmlFor: s, children: a }),
     /* @__PURE__ */ l.jsx("textarea", { ...F }),
-    x && /* @__PURE__ */ l.jsx(
+    b && /* @__PURE__ */ l.jsx(
       un,
       {
         max: r || i,
         value: c,
         label: o,
-        charsType: b
+        charsType: T
       }
     )
   ] });
 }
 function Ht({ dataField: e, isAsync: n }) {
-  return S(() => {
+  return C(() => {
     const t = /* @__PURE__ */ l.jsx(dn, { dataField: e });
-    return e ? /* @__PURE__ */ l.jsx(w, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(D, { isAsync: n });
+    return e ? /* @__PURE__ */ l.jsx(k, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(w, { isAsync: n });
   }, [e?.state?.value]);
 }
 function Yt({ dataField: e, isAsync: n }) {
-  return S(() => {
+  return C(() => {
     const t = /* @__PURE__ */ l.jsx(E, { dataField: e });
-    return e ? /* @__PURE__ */ l.jsx(w, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(D, { isAsync: n });
+    return e ? /* @__PURE__ */ l.jsx(k, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(w, { isAsync: n });
   }, [e?.state?.value]);
 }
 function Wt({ dataField: e, isAsync: n }) {
-  return S(() => {
+  return C(() => {
     const t = /* @__PURE__ */ l.jsx(E, { dataField: e });
-    return e ? /* @__PURE__ */ l.jsx(w, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(D, { isAsync: n });
+    return e ? /* @__PURE__ */ l.jsx(k, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(w, { isAsync: n });
   }, [e?.state?.value]);
 }
 function zt({ dataField: e, isAsync: n }) {
-  return S(() => {
+  return C(() => {
     const t = /* @__PURE__ */ l.jsx(E, { dataField: e });
-    return e ? /* @__PURE__ */ l.jsx(w, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(D, { isAsync: n });
+    return e ? /* @__PURE__ */ l.jsx(k, { component: t, dataField: e }) : /* @__PURE__ */ l.jsx(w, { isAsync: n });
   }, [e?.state?.value]);
 }
 const Y = (e) => {
@@ -559,8 +559,10 @@ const Y = (e) => {
   Y(e), _(e.errorData, s), e.errors[s] = !0, e.errorData[s].callers.push(n), e.errorData[s].errorType.push(t);
 }, hn = (e) => e.id ? e.id : e.name, mn = (e) => `Values in the ids array must be unique. Change the value at position ${e.array}`, yn = (e, n, t) => {
   for (let s = 0; s < e.length; s++) {
-    const { category: o, nidificate: r, position: i } = e[s], a = o + "Logic", c = t[a], u = n[i], d = hn(u), p = c.SSOT.indexOf(d), f = r ? mn(e[s]) : "id is duplicated";
-    fn(c, r ? "option" : d, f, p);
+    const { category: o, nidificate: r, position: i } = e[s], a = o + "Logic", c = t[a], u = n[i], d = hn(u), p = r ? mn(e[s]) : "id is duplicated", f = r ? "option" : d;
+    c.SSOT.forEach((h, y) => {
+      h === d && fn(c, f, p, y);
+    });
   }
 }, ae = {
   fieldsSSOT: [],
@@ -1077,9 +1079,9 @@ const Y = (e) => {
     o
   );
 }, Ct = (e, n, t, s) => {
-  const { fields: o, textareas: r, groups: i, selects: a } = n, { fieldsLogic: c, textareasLogic: u, groupsLogic: d, selectsLogic: p } = e, f = s.setFieldsState, h = s.setGroupsState, k = s.setSelectsState, y = s.setTextareasState;
-  bt.forEach((g) => {
-    G(c) && ne(t, g, c, o, f), G(u) && ne(t, g, u, r, y), G(d) && ne(t, g, d, i, h), G(p) && ne(t, g, p, a, k);
+  const { fields: o, textareas: r, groups: i, selects: a } = n, { fieldsLogic: c, textareasLogic: u, groupsLogic: d, selectsLogic: p } = e, f = s.setFieldsState, h = s.setGroupsState, y = s.setSelectsState, g = s.setTextareasState;
+  bt.forEach((x) => {
+    G(c) && ne(t, x, c, o, f), G(u) && ne(t, x, u, r, g), G(d) && ne(t, x, d, i, h), G(p) && ne(t, x, p, a, y);
   });
 }, me = (e, n, t) => {
   const s = typeof n[e] == "boolean";
@@ -1102,27 +1104,27 @@ const Y = (e) => {
   }
 }, Dt = (e, n, t, s, o) => {
   const r = n.fieldsLogic?.onChangeFuncs || {}, i = n.groupsLogic?.onChangeFuncs || {}, a = n.selectsLogic?.onChangeFuncs || {}, c = n.textareasLogic?.onChangeFuncs || {}, { setFieldsState: u, setGroupsState: d, setSelectsState: p, setTextareasState: f } = t, h = (q, M) => (A) => {
-    const { id: T, value: j, type: V } = A.target, m = me(T, M, j);
-    o.current.inputChanged = { id: T, type: V }, q((O) => ({
+    const { id: S, value: j, type: V } = A.target, m = me(S, M, j);
+    o.current.inputChanged = { id: S, type: V }, q((O) => ({
       ...O,
-      [T]: {
-        ...O[T],
+      [S]: {
+        ...O[S],
         value: j,
         returns: {
-          ...O[T]?.returns,
+          ...O[S]?.returns,
           onChange: m
         }
       }
     }));
-  }, k = (q) => {
+  }, y = (q) => {
     const M = Object.keys(t.groupsState[q].value), A = {};
-    return M.forEach((T) => {
-      A[T] = document.getElementById(T).checked;
+    return M.forEach((S) => {
+      A[S] = document.getElementById(S).checked;
     }), A;
-  }, y = (q, M) => (A) => {
-    const { id: T, value: j, type: V, name: m, checked: O } = A.target;
+  }, g = (q, M) => (A) => {
+    const { id: S, value: j, type: V, name: m, checked: O } = A.target;
     o.current.inputChanged = { id: m, type: V };
-    const oe = V === "radio" ? j : k(m), K = me(m, M, oe);
+    const oe = V === "radio" ? j : y(m), K = me(m, M, oe);
     q(V === "radio" ? (U) => ({
       ...U,
       [m]: {
@@ -1139,7 +1141,7 @@ const Y = (e) => {
         ...U[m],
         value: {
           ...U[m].value,
-          [T]: O
+          [S]: O
         },
         returns: {
           ...U[m]?.returns,
@@ -1147,8 +1149,8 @@ const Y = (e) => {
         }
       }
     }));
-  }, g = (q, M, A) => (T) => {
-    const { id: j, value: V, type: m } = T.target, O = m === "radio" || m === "checkbox" ? T.target.name : j;
+  }, x = (q, M, A) => (S) => {
+    const { id: j, value: V, type: m } = S.target, O = m === "radio" || m === "checkbox" ? S.target.name : j;
     o.current.inputChanged = { id: O, type: m };
     const oe = q(V, O);
     A((K) => ({
@@ -1161,15 +1163,15 @@ const Y = (e) => {
         }
       }
     }));
-  }, x = {
+  }, b = {
     fields: h(u, r),
     selects: h(p, a),
     textareas: h(f, c),
-    groups: y(d, i)
+    groups: g(d, i)
   };
-  vt(n, e, x, s);
-  const { configFields: b, configGroups: F, configSelects: N, configTextareas: se } = e;
-  return Ct(n, e, g, t), { configFields: b, configGroups: F, configSelects: N, configTextareas: se };
+  vt(n, e, b, s);
+  const { configFields: T, configGroups: F, configSelects: N, configTextareas: se } = e;
+  return Ct(n, e, x, t), { configFields: T, configGroups: F, configSelects: N, configTextareas: se };
 }, wt = (e, n, t) => {
   const { setFieldsState: s, setGroupsState: o, setSelectsState: r, setTextareasState: i } = n, { fieldsLogic: a, groupsLogic: c, selectsLogic: u, textareasLogic: d } = e || {}, p = "";
   s(() => B(a, "fields", p)), o(() => B(c, "groups", p)), r(() => B(u, "selects", p)), i(
